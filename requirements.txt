@@ -1,4 +1,4 @@
-# Multi-PDF RAG assignment dependencies
+# Multi-PDF RAG-Fusion assignment dependencies
 streamlit>=1.35,<2.0
 langchain>=0.2,<2.0
 langchain-core>=0.2,<2.0
